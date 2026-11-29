@@ -147,6 +147,7 @@ class Solution {
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Akshat318/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [2076-process-restricted-friend-requests](https://github.com/Akshat318/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Tree
 |  |
 | ------- |
@@ -175,4 +176,8 @@ class Solution {
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Akshat318/DSA/tree/master/0347-top-k-frequent-elements) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Akshat318/DSA/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
