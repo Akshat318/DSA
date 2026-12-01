@@ -61,6 +61,7 @@ class Solution {
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/Akshat318/DSA/tree/master/1922-count-good-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Akshat318/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Akshat318/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -87,6 +88,7 @@ class Solution {
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Sorting
 |  |
@@ -186,4 +188,28 @@ class Solution {
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Akshat318/DSA/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
