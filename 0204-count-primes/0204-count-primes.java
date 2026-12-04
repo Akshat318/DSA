@@ -1,29 +1,32 @@
-class Solution {
+import java.lang.*;
+class Solution { 
     public int countPrimes(int n) {
-        if (n <= 2) {
+        int c = 0;
+        if(n<=2)
+        {
             return 0;
         }
-
-        boolean[] isPrime = new boolean[n];
-        for (int i = 2; i < n; i++) {
-            isPrime[i] = true;
+       int a[] = new int[n];
+       for(int i = 2 ; i < Math.sqrt(n) ;i++ )  
+       {  
+        if(a[i] == 0)
+           
+       {
+          for(int j = 2*i ; j <n ; j = j+i)
+          {
+            a[j] = 1;
+          }
+       }
+       }
+       for(int i = 2; i < n;i++)
+       {
+        if(a[i] == 0)
+        {
+            c++;
         }
-
-       for (int i = 2; i * i < n; i++) {
-            if (isPrime[i]) {
-                for (int j = i * i; j < n; j += i) {
-                    isPrime[j] = false;
-                }
-            }
-        }
-
-        int count = 0;
-        for (int i = 2; i < n; i++) {
-            if (isPrime[i]) {
-                count++;
-            }
-        }
-
-        return count;
+       }
+       
+     
+       return c ;
     }
 }
