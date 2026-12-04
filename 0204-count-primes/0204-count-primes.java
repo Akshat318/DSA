@@ -6,27 +6,20 @@ class Solution {
         {
             return 0;
         }
-       int a[] = new int[n];
-       for(int i = 2 ; i < Math.sqrt(n) ;i++ )  
-       {  
-        if(a[i] == 0)
-           
-       {
-          for(int j = 2*i ; j <n ; j = j+i)
-          {
-            a[j] = 1;
-          }
-       }
-       }
-       for(int i = 2; i < n;i++)
-       {
-        if(a[i] == 0)
+       boolean a[] = new boolean[n];
+      for(int i = 2 ; i < n ; i++)
+      {
+        if(!a[i])
         {
             c++;
-        }
-       }
-       
-     
-       return c ;
+            if(i*i < n)
+            {
+            for(int j = 2*i ; j < n; j = j + i)
+            {
+                a[j] = true;
+            }
+        }}
+      }
+      return c;
     }
 }
