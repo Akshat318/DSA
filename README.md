@@ -35,6 +35,7 @@ class Solution {
 | ------- |
 | [0078-subsets](https://github.com/Akshat318/DSA/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/Akshat318/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Akshat318/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0496-next-greater-element-i](https://github.com/Akshat318/DSA/tree/master/0496-next-greater-element-i) |
@@ -62,6 +63,7 @@ class Solution {
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/Akshat318/DSA/tree/master/1922-count-good-numbers) |
@@ -203,6 +205,7 @@ class Solution {
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
@@ -233,4 +236,20 @@ class Solution {
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Akshat318/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
