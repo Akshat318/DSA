@@ -67,6 +67,7 @@ class Solution {
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
 | [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/Akshat318/DSA/tree/master/1922-count-good-numbers) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Akshat318/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Akshat318/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Akshat318/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Dynamic Programming
