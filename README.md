@@ -33,6 +33,7 @@ class Solution {
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Akshat318/DSA/tree/master/0001-two-sum) |
 | [0078-subsets](https://github.com/Akshat318/DSA/tree/master/0078-subsets) |
 | [0128-longest-consecutive-sequence](https://github.com/Akshat318/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
@@ -52,6 +53,7 @@ class Solution {
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Akshat318/DSA/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/Akshat318/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Akshat318/DSA/tree/master/0347-top-k-frequent-elements) |
