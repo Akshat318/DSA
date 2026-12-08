@@ -45,6 +45,7 @@ class Solution {
 | [1357-apply-discount-every-n-orders](https://github.com/Akshat318/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Akshat318/DSA/tree/master/2256-minimum-average-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akshat318/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akshat318/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Akshat318/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -178,6 +179,7 @@ class Solution {
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Akshat318/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [2256-minimum-average-difference](https://github.com/Akshat318/DSA/tree/master/2256-minimum-average-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
