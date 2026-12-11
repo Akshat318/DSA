@@ -95,6 +95,7 @@ class Solution {
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/Akshat318/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
 | ------- |
@@ -156,6 +157,7 @@ class Solution {
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshat318/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Akshat318/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akshat318/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3983-subsequence-after-one-replacement](https://github.com/Akshat318/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
