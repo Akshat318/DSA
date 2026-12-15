@@ -44,6 +44,7 @@ class Solution {
 | [1202-smallest-string-with-swaps](https://github.com/Akshat318/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Akshat318/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Akshat318/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Akshat318/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -178,6 +179,7 @@ class Solution {
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Akshat318/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Akshat318/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akshat318/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Prefix Sum
@@ -241,6 +243,7 @@ class Solution {
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Akshat318/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Akshat318/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 ## Topological Sort
 |  |
 | ------- |
@@ -277,4 +280,8 @@ class Solution {
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
