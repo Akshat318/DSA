@@ -1,0 +1,67 @@
+import java.util.*;
+
+class Solution {
+    static class Line {
+        long m, c;
+        Line(long m, long c) {
+            this.m = m;
+            this.c = c;
+        }
+        long eval(long x) {
+            return m * x + c;
+        }
+    }
+
+    private boolean isRedundant(Line l1, Line l2, Line l3) {
+        return (__int128_check(l2.c - l1.c, l2.m - l3.m) >= __int128_check(l3.c - l2.c, l1.m - l2.m));
+    }
+
+    private double __int128_check(long a, long b) {
+        return (double) a * (double) b;
+    }
+
+    public long minimumCost(int[] nums, int[] cost, int k) {
+        int n = nums.length;
+        long[] prefNum = new long[n + 1];
+        long[] prefCost = new long[n + 1];
+
+        for (int i = 0; i < n; i++) {
+            prefNum[i + 1] = prefNum[i] + nums[i];
+            prefCost[i + 1] = prefCost[i] + cost[i];
+        }
+
+        long totalCost = prefCost[n];
+        long[] dp = new long[n + 1];
+        Deque<Line> hull = new ArrayDeque<>();
+
+        for (int r = 1; r <= n; r++) {
+            long m = -prefCost[r - 1];
+            long c = dp[r - 1] + (long) k * (totalCost - prefCost[r - 1]);
+            Line newLine = new Line(m, c);
+
+            while (hull.size() >= 2) {
+                Line last = hull.pollLast();
+                Line secondLast = hull.peekLast();
+                if (!isRedundant(secondLast, last, newLine)) {
+                    hull.addLast(last);
+                    break;
+                }
+            }
+            hull.addLast(newLine);
+
+            long x = prefNum[r];
+            while (hull.size() >= 2) {
+                Line first = hull.pollFirst();
+                Line second = hull.peekFirst();
+                if (first.eval(x) < second.eval(x)) {
+                    hull.addFirst(first);
+                    break;
+                }
+            }
+
+            dp[r] = hull.peekFirst().eval(x) + x * prefCost[r];
+        }
+
+        return dp[n];
+    }
+}
