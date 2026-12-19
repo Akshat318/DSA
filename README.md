@@ -44,6 +44,7 @@ class Solution {
 | [1202-smallest-string-with-swaps](https://github.com/Akshat318/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Akshat318/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Akshat318/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Akshat318/DSA/tree/master/2256-minimum-average-difference) |
@@ -98,6 +99,7 @@ class Solution {
 |  |
 | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Akshat318/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Akshat318/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3983-subsequence-after-one-replacement](https://github.com/Akshat318/DSA/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Search
 |  |
@@ -158,6 +160,7 @@ class Solution {
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Akshat318/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1202-smallest-string-with-swaps](https://github.com/Akshat318/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Akshat318/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshat318/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Akshat318/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Akshat318/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
