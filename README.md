@@ -47,6 +47,7 @@ class Solution {
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Akshat318/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Akshat318/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshat318/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Akshat318/DSA/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Akshat318/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Akshat318/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -137,6 +138,7 @@ class Solution {
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Akshat318/DSA/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshat318/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Akshat318/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Segment Tree
 |  |
@@ -150,6 +152,7 @@ class Solution {
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Akshat318/DSA/tree/master/0496-next-greater-element-i) |
+| [2104-sum-of-subarray-ranges](https://github.com/Akshat318/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Akshat318/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
