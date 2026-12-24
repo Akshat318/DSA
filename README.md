@@ -77,6 +77,7 @@ class Solution {
 | ------- |
 | [0204-count-primes](https://github.com/Akshat318/DSA/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Akshat318/DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Akshat318/DSA/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Akshat318/DSA/tree/master/1201-ugly-number-iii) |
 | [1922-count-good-numbers](https://github.com/Akshat318/DSA/tree/master/1922-count-good-numbers) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Akshat318/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -299,4 +300,8 @@ class Solution {
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Akshat318/DSA/tree/master/1992-find-all-groups-of-farmland) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Akshat318/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
